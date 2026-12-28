@@ -1,0 +1,19 @@
+site,group,requests,share_pct,bytes,share_bytes_pct,filter_search_switch_pct,error_pct,requests_without_store_switch,share_without_store_switch_pct
+demo stores,AI crawler,590154,5.3,7674730115,15.85,41.01,11.79,363877,7.56
+demo stores,Search engine,240993,2.16,1259968396,2.6,44.66,4.39,143570,2.98
+demo stores,SEO tool,5295578,47.57,17858140127,36.88,98.21,22.8,1320525,27.44
+demo stores,Link preview,115409,1.04,2279319559,4.71,0.0,0.16,115409,2.4
+demo stores,Other declared bots and scripts,40787,0.37,389879194,0.81,25.95,13.05,33974,0.71
+demo stores,Browser user agent,4839320,43.47,18941998430,39.12,43.08,2.55,2824341,58.69
+demo stores,Empty user agent,10692,0.1,18393186,0.04,8.31,98.43,10692,0.22
+demo stores,Googlebot only,14447,0.13,77782178,0.16,7.92,8.9,14018,0.29
+demo stores,All declared bots,6282921,56.44,29462037391,60.84,88.51,20.58,1977355,41.09
+company website,AI crawler,29029,8.37,860762962,7.39,3.25,17.32,29029,8.37
+company website,Search engine,23148,6.67,530677103,4.55,6.29,31.25,23148,6.67
+company website,SEO tool,4685,1.35,181339619,1.56,1.75,13.9,4685,1.35
+company website,Link preview,5348,1.54,126288054,1.08,0.19,0.67,5348,1.54
+company website,Other declared bots and scripts,84429,24.35,2491212439,21.37,1.67,7.7,84429,24.35
+company website,Browser user agent,197530,56.96,7441486364,63.85,3.25,25.67,197530,56.96
+company website,Empty user agent,2628,0.76,23088097,0.2,9.59,89.42,2628,0.76
+company website,Googlebot only,7492,2.16,143507676,1.23,7.85,61.72,7492,2.16
+company website,All declared bots,146639,42.28,4190280177,35.95,2.66,13.26,146639,42.28

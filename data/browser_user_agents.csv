@@ -1,0 +1,3 @@
+site,addresses,one_request_only,one_request_pct,never_static,never_static_pct,requests_from_never_static,requests_from_never_static_pct
+demo stores,493261,252395,51.17,415191,84.17,1886278,38.98
+company website,30164,20738,68.75,19263,63.86,121231,61.37

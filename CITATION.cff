@@ -1,0 +1,18 @@
+cff-version: 1.2.0
+title: Store crawler data, December 2026
+message: If you use this data, please cite it as below.
+type: dataset
+authors:
+  - name: M-Connect Media
+    website: https://www.mconnectmedia.com
+version: "2026-12-28"
+date-released: "2026-12-28"
+repository-code: https://github.com/mcsventures/store-crawler-data
+url: https://www.mconnectmedia.com/insights/who-crawls-an-online-store-ai-era/
+keywords:
+  - web crawlers
+  - ai crawlers
+  - ecommerce
+  - magento
+  - access logs
+license: CC-BY-4.0

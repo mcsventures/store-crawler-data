@@ -1,0 +1,34 @@
+crawler,site,requests_claiming_the_name,from_published_addresses,from_other_addresses,from_published_pct,secret_file_requests_from_published,secret_file_requests_from_other,addresses_seen,addresses_seen_on_list,list_url,prefixes_in_list,list_dated,list_downloaded
+Googlebot,demo stores,14447,13685,762,94.73,0,526,161,113,https://developers.google.com/static/crawling/ipranges/common-crawlers.json,317,2026-12-25,2026-12-28
+Googlebot,company website,7492,7332,160,97.86,2,12,65,16,https://developers.google.com/static/crawling/ipranges/common-crawlers.json,317,2026-12-25,2026-12-28
+Googlebot,both,21939,21017,922,95.8,2,538,209,121,https://developers.google.com/static/crawling/ipranges/common-crawlers.json,317,2026-12-25,2026-12-28
+Bingbot,demo stores,644,621,23,96.43,0,0,202,201,https://www.bing.com/toolbox/bingbot.json,29,2024-01-03,2026-12-28
+Bingbot,company website,3296,3296,0,100.0,4,0,235,235,https://www.bing.com/toolbox/bingbot.json,29,2024-01-03,2026-12-28
+Bingbot,both,3940,3917,23,99.42,4,0,254,253,https://www.bing.com/toolbox/bingbot.json,29,2024-01-03,2026-12-28
+GPTBot,demo stores,5182,5182,0,100.0,0,0,31,31,https://openai.com/gptbot.json,18,2026-09-22,2026-12-28
+GPTBot,company website,579,579,0,100.0,0,0,7,7,https://openai.com/gptbot.json,18,2026-09-22,2026-12-28
+GPTBot,both,5761,5761,0,100.0,0,0,37,37,https://openai.com/gptbot.json,18,2026-09-22,2026-12-28
+OAI-SearchBot,demo stores,554,554,0,100.0,0,0,155,155,https://openai.com/searchbot.json,39,2026-01-02,2026-12-28
+OAI-SearchBot,company website,585,576,9,98.46,0,0,195,191,https://openai.com/searchbot.json,39,2026-01-02,2026-12-28
+OAI-SearchBot,both,1139,1130,9,99.21,0,0,316,312,https://openai.com/searchbot.json,39,2026-01-02,2026-12-28
+ChatGPT-User,demo stores,171,0,171,0.0,0,142,37,0,https://openai.com/chatgpt-user.json,364,2026-12-11,2026-12-28
+ChatGPT-User,company website,161,131,30,81.37,0,19,124,106,https://openai.com/chatgpt-user.json,364,2026-12-11,2026-12-28
+ChatGPT-User,both,332,131,201,39.46,0,161,154,106,https://openai.com/chatgpt-user.json,364,2026-12-11,2026-12-28
+ClaudeBot,demo stores,6859,6859,0,100.0,0,0,36,36,https://claude.com/crawling/bots.json,15,2026-12-19,2026-12-28
+ClaudeBot,company website,1530,1530,0,100.0,0,0,34,34,https://claude.com/crawling/bots.json,15,2026-12-19,2026-12-28
+ClaudeBot,both,8389,8389,0,100.0,0,0,54,54,https://claude.com/crawling/bots.json,15,2026-12-19,2026-12-28
+PerplexityBot,demo stores,0,0,0,,0,0,0,0,https://www.perplexity.ai/perplexitybot.json,21,2026-11-18,2026-12-28
+PerplexityBot,company website,1377,1377,0,100.0,0,0,12,12,https://www.perplexity.ai/perplexitybot.json,21,2026-11-18,2026-12-28
+PerplexityBot,both,1377,1377,0,100.0,0,0,12,12,https://www.perplexity.ai/perplexitybot.json,21,2026-11-18,2026-12-28
+Applebot,demo stores,37770,37770,0,100.0,0,0,1260,1260,https://search.developer.apple.com/applebot.json,24,2026-09-15,2026-12-28
+Applebot,company website,1656,1655,1,99.94,0,0,665,664,https://search.developer.apple.com/applebot.json,24,2026-09-15,2026-12-28
+Applebot,both,39426,39425,1,100.0,0,0,1709,1708,https://search.developer.apple.com/applebot.json,24,2026-09-15,2026-12-28
+Amazonbot,demo stores,3739,3739,0,100.0,0,0,432,432,https://amzndevresources.com/amazonbot/amazonbot-ip-addresses.json,524,2026-12-23,2026-12-28
+Amazonbot,company website,2437,2437,0,100.0,0,0,430,430,https://amzndevresources.com/amazonbot/amazonbot-ip-addresses.json,524,2026-12-23,2026-12-28
+Amazonbot,both,6176,6176,0,100.0,0,0,432,432,https://amzndevresources.com/amazonbot/amazonbot-ip-addresses.json,524,2026-12-23,2026-12-28
+CCBot,demo stores,863,863,0,100.0,0,0,6,6,https://index.commoncrawl.org/ccbot.json,5,2026-08-11,2026-12-28
+CCBot,company website,0,0,0,,0,0,0,0,https://index.commoncrawl.org/ccbot.json,5,2026-08-11,2026-12-28
+CCBot,both,863,863,0,100.0,0,0,6,6,https://index.commoncrawl.org/ccbot.json,5,2026-08-11,2026-12-28
+AhrefsBot,demo stores,1411,1411,0,100.0,0,0,222,222,https://api.ahrefs.com/v3/public/crawler-ip-ranges,81,,2026-12-28
+AhrefsBot,company website,630,630,0,100.0,1,0,321,321,https://api.ahrefs.com/v3/public/crawler-ip-ranges,81,,2026-12-28
+AhrefsBot,both,2041,2041,0,100.0,1,0,446,446,https://api.ahrefs.com/v3/public/crawler-ip-ranges,81,,2026-12-28

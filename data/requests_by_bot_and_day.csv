@@ -1,0 +1,820 @@
+site,date,client,requests
+demo stores,2026-12-07,GPTBot,467
+demo stores,2026-12-07,OAI-SearchBot,60
+demo stores,2026-12-07,ClaudeBot,43
+demo stores,2026-12-07,Meta-ExternalAgent,13924
+demo stores,2026-12-07,Meta-WebIndexer,16586
+demo stores,2026-12-07,Amazonbot,39
+demo stores,2026-12-07,Applebot,1309
+demo stores,2026-12-07,Bytespider,836
+demo stores,2026-12-07,CCBot,62
+demo stores,2026-12-07,ElevenlabsCrawler,56
+demo stores,2026-12-07,Googlebot,137
+demo stores,2026-12-07,Other Google fetchers,264
+demo stores,2026-12-07,Bingbot,29
+demo stores,2026-12-07,PetalBot,9583
+demo stores,2026-12-07,Baiduspider,4026
+demo stores,2026-12-07,Sogou,3668
+demo stores,2026-12-07,YandexBot,38
+demo stores,2026-12-07,SemrushBot,370227
+demo stores,2026-12-07,AhrefsBot,2
+demo stores,2026-12-07,MJ12bot,6
+demo stores,2026-12-07,DotBot,270
+demo stores,2026-12-07,facebookexternalhit,7934
+demo stores,2026-12-07,Other declared bots and scripts,1955
+demo stores,2026-12-07,Other software,29
+demo stores,2026-12-07,Browser user agent,67630
+demo stores,2026-12-07,Empty user agent,1733
+demo stores,2026-12-08,OAI-SearchBot,36
+demo stores,2026-12-08,ClaudeBot,65
+demo stores,2026-12-08,Meta-ExternalAgent,11956
+demo stores,2026-12-08,Meta-WebIndexer,18845
+demo stores,2026-12-08,Amazonbot,68
+demo stores,2026-12-08,Applebot,214
+demo stores,2026-12-08,Bytespider,3989
+demo stores,2026-12-08,CCBot,147
+demo stores,2026-12-08,ElevenlabsCrawler,1399
+demo stores,2026-12-08,Googlebot,1669
+demo stores,2026-12-08,Other Google fetchers,133
+demo stores,2026-12-08,Bingbot,17
+demo stores,2026-12-08,PetalBot,8253
+demo stores,2026-12-08,Baiduspider,3579
+demo stores,2026-12-08,Sogou,3364
+demo stores,2026-12-08,YandexBot,16
+demo stores,2026-12-08,SemrushBot,376510
+demo stores,2026-12-08,AhrefsBot,829
+demo stores,2026-12-08,MJ12bot,3
+demo stores,2026-12-08,DotBot,355
+demo stores,2026-12-08,facebookexternalhit,7934
+demo stores,2026-12-08,Other declared bots and scripts,1259
+demo stores,2026-12-08,Other software,313
+demo stores,2026-12-08,Browser user agent,70487
+demo stores,2026-12-08,Empty user agent,1688
+demo stores,2026-12-09,GPTBot,1
+demo stores,2026-12-09,OAI-SearchBot,36
+demo stores,2026-12-09,ClaudeBot,85
+demo stores,2026-12-09,Meta-ExternalAgent,13208
+demo stores,2026-12-09,Meta-WebIndexer,19467
+demo stores,2026-12-09,Amazonbot,44
+demo stores,2026-12-09,Applebot,542
+demo stores,2026-12-09,Bytespider,1279
+demo stores,2026-12-09,CCBot,88
+demo stores,2026-12-09,ElevenlabsCrawler,2945
+demo stores,2026-12-09,Googlebot,3395
+demo stores,2026-12-09,Other Google fetchers,542
+demo stores,2026-12-09,Bingbot,36
+demo stores,2026-12-09,PetalBot,8879
+demo stores,2026-12-09,Baiduspider,3117
+demo stores,2026-12-09,Sogou,2658
+demo stores,2026-12-09,YandexBot,5
+demo stores,2026-12-09,SemrushBot,369740
+demo stores,2026-12-09,MJ12bot,5
+demo stores,2026-12-09,DotBot,138
+demo stores,2026-12-09,facebookexternalhit,7918
+demo stores,2026-12-09,Other declared bots and scripts,1488
+demo stores,2026-12-09,Other software,60
+demo stores,2026-12-09,Browser user agent,71861
+demo stores,2026-12-09,Empty user agent,3134
+demo stores,2026-12-10,GPTBot,4529
+demo stores,2026-12-10,OAI-SearchBot,59
+demo stores,2026-12-10,ClaudeBot,95
+demo stores,2026-12-10,Meta-ExternalAgent,16511
+demo stores,2026-12-10,Meta-WebIndexer,16545
+demo stores,2026-12-10,Amazonbot,6
+demo stores,2026-12-10,Applebot,5187
+demo stores,2026-12-10,Bytespider,1249
+demo stores,2026-12-10,CCBot,183
+demo stores,2026-12-10,ElevenlabsCrawler,1450
+demo stores,2026-12-10,Googlebot,3695
+demo stores,2026-12-10,Other Google fetchers,241
+demo stores,2026-12-10,Bingbot,42
+demo stores,2026-12-10,PetalBot,10885
+demo stores,2026-12-10,Baiduspider,2936
+demo stores,2026-12-10,Sogou,2498
+demo stores,2026-12-10,YandexBot,5
+demo stores,2026-12-10,SemrushBot,381747
+demo stores,2026-12-10,AhrefsBot,2
+demo stores,2026-12-10,MJ12bot,23
+demo stores,2026-12-10,DotBot,195
+demo stores,2026-12-10,DataForSeoBot,99
+demo stores,2026-12-10,facebookexternalhit,7975
+demo stores,2026-12-10,Other declared bots and scripts,2068
+demo stores,2026-12-10,Other software,62
+demo stores,2026-12-10,Browser user agent,55005
+demo stores,2026-12-10,Empty user agent,34
+demo stores,2026-12-11,OAI-SearchBot,34
+demo stores,2026-12-11,ClaudeBot,78
+demo stores,2026-12-11,Meta-ExternalAgent,18008
+demo stores,2026-12-11,Meta-WebIndexer,15972
+demo stores,2026-12-11,Amazonbot,3
+demo stores,2026-12-11,Applebot,6227
+demo stores,2026-12-11,Bytespider,642
+demo stores,2026-12-11,CCBot,102
+demo stores,2026-12-11,ElevenlabsCrawler,2458
+demo stores,2026-12-11,Googlebot,877
+demo stores,2026-12-11,Other Google fetchers,215
+demo stores,2026-12-11,Bingbot,25
+demo stores,2026-12-11,PetalBot,11885
+demo stores,2026-12-11,Baiduspider,3145
+demo stores,2026-12-11,Sogou,2256
+demo stores,2026-12-11,YandexBot,8
+demo stores,2026-12-11,SemrushBot,269919
+demo stores,2026-12-11,AhrefsBot,4
+demo stores,2026-12-11,MJ12bot,96
+demo stores,2026-12-11,DotBot,131
+demo stores,2026-12-11,facebookexternalhit,7914
+demo stores,2026-12-11,Other declared bots and scripts,1499
+demo stores,2026-12-11,Other software,74
+demo stores,2026-12-11,Browser user agent,69522
+demo stores,2026-12-11,Empty user agent,132
+demo stores,2026-12-12,OAI-SearchBot,34
+demo stores,2026-12-12,ClaudeBot,115
+demo stores,2026-12-12,Meta-ExternalAgent,14744
+demo stores,2026-12-12,Meta-WebIndexer,17453
+demo stores,2026-12-12,Amazonbot,6
+demo stores,2026-12-12,Applebot,6642
+demo stores,2026-12-12,Bytespider,813
+demo stores,2026-12-12,ElevenlabsCrawler,1262
+demo stores,2026-12-12,Googlebot,321
+demo stores,2026-12-12,Other Google fetchers,209
+demo stores,2026-12-12,Bingbot,24
+demo stores,2026-12-12,PetalBot,13860
+demo stores,2026-12-12,Baiduspider,4238
+demo stores,2026-12-12,Sogou,3186
+demo stores,2026-12-12,YandexBot,32
+demo stores,2026-12-12,SemrushBot,406174
+demo stores,2026-12-12,MJ12bot,110
+demo stores,2026-12-12,DotBot,354
+demo stores,2026-12-12,facebookexternalhit,8936
+demo stores,2026-12-12,Other declared bots and scripts,1305
+demo stores,2026-12-12,Other software,598
+demo stores,2026-12-12,Browser user agent,60804
+demo stores,2026-12-12,Empty user agent,58
+demo stores,2026-12-13,OAI-SearchBot,35
+demo stores,2026-12-13,ChatGPT-User,97
+demo stores,2026-12-13,ClaudeBot,100
+demo stores,2026-12-13,Meta-ExternalAgent,15468
+demo stores,2026-12-13,Meta-WebIndexer,16585
+demo stores,2026-12-13,Amazonbot,23
+demo stores,2026-12-13,Applebot,5371
+demo stores,2026-12-13,Bytespider,3386
+demo stores,2026-12-13,CCBot,281
+demo stores,2026-12-13,ElevenlabsCrawler,483
+demo stores,2026-12-13,Googlebot,989
+demo stores,2026-12-13,Other Google fetchers,373
+demo stores,2026-12-13,Bingbot,20
+demo stores,2026-12-13,PetalBot,13190
+demo stores,2026-12-13,Baiduspider,4624
+demo stores,2026-12-13,Sogou,2889
+demo stores,2026-12-13,YandexBot,47
+demo stores,2026-12-13,SemrushBot,380786
+demo stores,2026-12-13,MJ12bot,20
+demo stores,2026-12-13,DotBot,326
+demo stores,2026-12-13,facebookexternalhit,8190
+demo stores,2026-12-13,Other declared bots and scripts,4821
+demo stores,2026-12-13,Other software,226
+demo stores,2026-12-13,Browser user agent,86091
+demo stores,2026-12-13,Empty user agent,35
+demo stores,2026-12-14,GPTBot,1
+demo stores,2026-12-14,OAI-SearchBot,36
+demo stores,2026-12-14,ClaudeBot,93
+demo stores,2026-12-14,Meta-ExternalAgent,15670
+demo stores,2026-12-14,Meta-WebIndexer,13810
+demo stores,2026-12-14,Amazonbot,8
+demo stores,2026-12-14,Applebot,4667
+demo stores,2026-12-14,Bytespider,1154
+demo stores,2026-12-14,ElevenlabsCrawler,101
+demo stores,2026-12-14,Googlebot,864
+demo stores,2026-12-14,Other Google fetchers,69
+demo stores,2026-12-14,Bingbot,17
+demo stores,2026-12-14,PetalBot,12162
+demo stores,2026-12-14,Baiduspider,3109
+demo stores,2026-12-14,Sogou,1298
+demo stores,2026-12-14,YandexBot,66
+demo stores,2026-12-14,SemrushBot,375426
+demo stores,2026-12-14,MJ12bot,17
+demo stores,2026-12-14,DotBot,193
+demo stores,2026-12-14,DataForSeoBot,81
+demo stores,2026-12-14,facebookexternalhit,8277
+demo stores,2026-12-14,Other declared bots and scripts,4081
+demo stores,2026-12-14,Other software,330
+demo stores,2026-12-14,Browser user agent,173467
+demo stores,2026-12-14,Empty user agent,391
+demo stores,2026-12-15,OAI-SearchBot,35
+demo stores,2026-12-15,ClaudeBot,803
+demo stores,2026-12-15,Meta-ExternalAgent,15889
+demo stores,2026-12-15,Meta-WebIndexer,21068
+demo stores,2026-12-15,Amazonbot,82
+demo stores,2026-12-15,Applebot,2434
+demo stores,2026-12-15,Bytespider,1541
+demo stores,2026-12-15,ElevenlabsCrawler,189
+demo stores,2026-12-15,Googlebot,499
+demo stores,2026-12-15,Other Google fetchers,484
+demo stores,2026-12-15,Bingbot,41
+demo stores,2026-12-15,PetalBot,8111
+demo stores,2026-12-15,Baiduspider,4184
+demo stores,2026-12-15,Sogou,5455
+demo stores,2026-12-15,YandexBot,61
+demo stores,2026-12-15,SemrushBot,387620
+demo stores,2026-12-15,AhrefsBot,287
+demo stores,2026-12-15,MJ12bot,4
+demo stores,2026-12-15,DotBot,185
+demo stores,2026-12-15,DataForSeoBot,91
+demo stores,2026-12-15,facebookexternalhit,7931
+demo stores,2026-12-15,Other declared bots and scripts,2248
+demo stores,2026-12-15,Other software,483
+demo stores,2026-12-15,Browser user agent,97670
+demo stores,2026-12-15,Empty user agent,584
+demo stores,2026-12-16,OAI-SearchBot,34
+demo stores,2026-12-16,ClaudeBot,379
+demo stores,2026-12-16,Meta-ExternalAgent,14332
+demo stores,2026-12-16,Meta-WebIndexer,18715
+demo stores,2026-12-16,Amazonbot,134
+demo stores,2026-12-16,Applebot,296
+demo stores,2026-12-16,Bytespider,1336
+demo stores,2026-12-16,ElevenlabsCrawler,397
+demo stores,2026-12-16,Googlebot,184
+demo stores,2026-12-16,Other Google fetchers,139
+demo stores,2026-12-16,Bingbot,65
+demo stores,2026-12-16,PetalBot,8920
+demo stores,2026-12-16,Baiduspider,888
+demo stores,2026-12-16,Sogou,1884
+demo stores,2026-12-16,YandexBot,56
+demo stores,2026-12-16,SemrushBot,282316
+demo stores,2026-12-16,MJ12bot,5
+demo stores,2026-12-16,DotBot,153
+demo stores,2026-12-16,DataForSeoBot,5
+demo stores,2026-12-16,facebookexternalhit,7940
+demo stores,2026-12-16,Other declared bots and scripts,2025
+demo stores,2026-12-16,Other software,1083
+demo stores,2026-12-16,Browser user agent,671594
+demo stores,2026-12-16,Empty user agent,801
+demo stores,2026-12-17,GPTBot,92
+demo stores,2026-12-17,OAI-SearchBot,36
+demo stores,2026-12-17,ChatGPT-User,74
+demo stores,2026-12-17,ClaudeBot,182
+demo stores,2026-12-17,Meta-ExternalAgent,16579
+demo stores,2026-12-17,Meta-WebIndexer,16965
+demo stores,2026-12-17,Amazonbot,274
+demo stores,2026-12-17,Applebot,532
+demo stores,2026-12-17,Bytespider,1627
+demo stores,2026-12-17,ElevenlabsCrawler,4592
+demo stores,2026-12-17,Googlebot,436
+demo stores,2026-12-17,Other Google fetchers,149
+demo stores,2026-12-17,Bingbot,73
+demo stores,2026-12-17,PetalBot,7389
+demo stores,2026-12-17,Baiduspider,3100
+demo stores,2026-12-17,Sogou,1686
+demo stores,2026-12-17,YandexBot,83
+demo stores,2026-12-17,SemrushBot,406886
+demo stores,2026-12-17,MJ12bot,5
+demo stores,2026-12-17,DotBot,163
+demo stores,2026-12-17,facebookexternalhit,7864
+demo stores,2026-12-17,Other declared bots and scripts,3309
+demo stores,2026-12-17,Other software,652
+demo stores,2026-12-17,Browser user agent,894998
+demo stores,2026-12-17,Empty user agent,110
+demo stores,2026-12-18,GPTBot,92
+demo stores,2026-12-18,OAI-SearchBot,39
+demo stores,2026-12-18,ClaudeBot,4040
+demo stores,2026-12-18,Meta-ExternalAgent,16893
+demo stores,2026-12-18,Meta-WebIndexer,16723
+demo stores,2026-12-18,Amazonbot,387
+demo stores,2026-12-18,Applebot,559
+demo stores,2026-12-18,Bytespider,1179
+demo stores,2026-12-18,ElevenlabsCrawler,8488
+demo stores,2026-12-18,Googlebot,224
+demo stores,2026-12-18,Other Google fetchers,174
+demo stores,2026-12-18,Bingbot,63
+demo stores,2026-12-18,PetalBot,8618
+demo stores,2026-12-18,Baiduspider,2409
+demo stores,2026-12-18,Sogou,1469
+demo stores,2026-12-18,YandexBot,78
+demo stores,2026-12-18,SemrushBot,384105
+demo stores,2026-12-18,AhrefsBot,285
+demo stores,2026-12-18,MJ12bot,6
+demo stores,2026-12-18,DotBot,159
+demo stores,2026-12-18,DataForSeoBot,49
+demo stores,2026-12-18,facebookexternalhit,7957
+demo stores,2026-12-18,Other declared bots and scripts,2355
+demo stores,2026-12-18,Other software,1528
+demo stores,2026-12-18,Browser user agent,841082
+demo stores,2026-12-18,Empty user agent,65
+demo stores,2026-12-19,OAI-SearchBot,33
+demo stores,2026-12-19,ClaudeBot,698
+demo stores,2026-12-19,Meta-ExternalAgent,16828
+demo stores,2026-12-19,Meta-WebIndexer,15446
+demo stores,2026-12-19,Amazonbot,782
+demo stores,2026-12-19,Applebot,1775
+demo stores,2026-12-19,Bytespider,1394
+demo stores,2026-12-19,ElevenlabsCrawler,6138
+demo stores,2026-12-19,Googlebot,768
+demo stores,2026-12-19,Other Google fetchers,302
+demo stores,2026-12-19,Bingbot,63
+demo stores,2026-12-19,PetalBot,8761
+demo stores,2026-12-19,Baiduspider,1400
+demo stores,2026-12-19,Sogou,127
+demo stores,2026-12-19,YandexBot,61
+demo stores,2026-12-19,SemrushBot,379336
+demo stores,2026-12-19,AhrefsBot,2
+demo stores,2026-12-19,MJ12bot,3
+demo stores,2026-12-19,DotBot,165
+demo stores,2026-12-19,facebookexternalhit,7950
+demo stores,2026-12-19,Other declared bots and scripts,1504
+demo stores,2026-12-19,Other software,1166
+demo stores,2026-12-19,Browser user agent,916244
+demo stores,2026-12-19,Empty user agent,232
+demo stores,2026-12-20,OAI-SearchBot,36
+demo stores,2026-12-20,ClaudeBot,75
+demo stores,2026-12-20,Meta-ExternalAgent,16508
+demo stores,2026-12-20,Meta-WebIndexer,16909
+demo stores,2026-12-20,Amazonbot,1692
+demo stores,2026-12-20,Applebot,1460
+demo stores,2026-12-20,Bytespider,870
+demo stores,2026-12-20,ElevenlabsCrawler,9450
+demo stores,2026-12-20,Googlebot,381
+demo stores,2026-12-20,Other Google fetchers,276
+demo stores,2026-12-20,Bingbot,74
+demo stores,2026-12-20,PetalBot,10329
+demo stores,2026-12-20,Baiduspider,2508
+demo stores,2026-12-20,Sogou,23
+demo stores,2026-12-20,YandexBot,43
+demo stores,2026-12-20,SemrushBot,393974
+demo stores,2026-12-20,MJ12bot,3
+demo stores,2026-12-20,DotBot,212
+demo stores,2026-12-20,facebookexternalhit,7968
+demo stores,2026-12-20,Other declared bots and scripts,2204
+demo stores,2026-12-20,Other software,1061
+demo stores,2026-12-20,Browser user agent,603176
+demo stores,2026-12-20,Empty user agent,1131
+demo stores,2026-12-21,OAI-SearchBot,11
+demo stores,2026-12-21,ClaudeBot,8
+demo stores,2026-12-21,Meta-ExternalAgent,6065
+demo stores,2026-12-21,Meta-WebIndexer,5190
+demo stores,2026-12-21,Amazonbot,191
+demo stores,2026-12-21,Applebot,555
+demo stores,2026-12-21,Bytespider,539
+demo stores,2026-12-21,ElevenlabsCrawler,4912
+demo stores,2026-12-21,Googlebot,8
+demo stores,2026-12-21,Other Google fetchers,10
+demo stores,2026-12-21,Bingbot,55
+demo stores,2026-12-21,PetalBot,4289
+demo stores,2026-12-21,Baiduspider,814
+demo stores,2026-12-21,Sogou,44
+demo stores,2026-12-21,YandexBot,27
+demo stores,2026-12-21,SemrushBot,125316
+demo stores,2026-12-21,MJ12bot,2
+demo stores,2026-12-21,DotBot,94
+demo stores,2026-12-21,DataForSeoBot,359
+demo stores,2026-12-21,facebookexternalhit,2721
+demo stores,2026-12-21,Other declared bots and scripts,478
+demo stores,2026-12-21,Other software,523
+demo stores,2026-12-21,Browser user agent,159689
+demo stores,2026-12-21,Empty user agent,564
+company website,2026-12-07,GPTBot,25
+company website,2026-12-07,OAI-SearchBot,37
+company website,2026-12-07,ChatGPT-User,12
+company website,2026-12-07,ClaudeBot,30
+company website,2026-12-07,Claude-User,4
+company website,2026-12-07,PerplexityBot,93
+company website,2026-12-07,Meta-ExternalAgent,20
+company website,2026-12-07,Meta-WebIndexer,1110
+company website,2026-12-07,Amazonbot,291
+company website,2026-12-07,Applebot,64
+company website,2026-12-07,Bytespider,92
+company website,2026-12-07,ElevenlabsCrawler,4
+company website,2026-12-07,DuckAssistBot,3
+company website,2026-12-07,Googlebot,389
+company website,2026-12-07,Other Google fetchers,72
+company website,2026-12-07,Bingbot,237
+company website,2026-12-07,PetalBot,137
+company website,2026-12-07,Baiduspider,334
+company website,2026-12-07,Sogou,3
+company website,2026-12-07,YandexBot,6
+company website,2026-12-07,DuckDuckBot,8
+company website,2026-12-07,SemrushBot,1503
+company website,2026-12-07,AhrefsBot,69
+company website,2026-12-07,MJ12bot,68
+company website,2026-12-07,DotBot,37
+company website,2026-12-07,DataForSeoBot,1
+company website,2026-12-07,facebookexternalhit,446
+company website,2026-12-07,Other declared bots and scripts,2668
+company website,2026-12-07,Other software,171
+company website,2026-12-07,Browser user agent,16487
+company website,2026-12-07,Empty user agent,381
+company website,2026-12-08,GPTBot,26
+company website,2026-12-08,OAI-SearchBot,118
+company website,2026-12-08,ChatGPT-User,6
+company website,2026-12-08,ClaudeBot,43
+company website,2026-12-08,Claude-User,10
+company website,2026-12-08,PerplexityBot,123
+company website,2026-12-08,Meta-ExternalAgent,4
+company website,2026-12-08,Meta-WebIndexer,989
+company website,2026-12-08,Amazonbot,253
+company website,2026-12-08,Applebot,100
+company website,2026-12-08,Bytespider,218
+company website,2026-12-08,ElevenlabsCrawler,8
+company website,2026-12-08,Googlebot,446
+company website,2026-12-08,Other Google fetchers,74
+company website,2026-12-08,Bingbot,142
+company website,2026-12-08,PetalBot,116
+company website,2026-12-08,Baiduspider,260
+company website,2026-12-08,Sogou,71
+company website,2026-12-08,YandexBot,5
+company website,2026-12-08,DuckDuckBot,4
+company website,2026-12-08,SemrushBot,53
+company website,2026-12-08,AhrefsBot,45
+company website,2026-12-08,MJ12bot,9
+company website,2026-12-08,DotBot,8
+company website,2026-12-08,DataForSeoBot,2
+company website,2026-12-08,facebookexternalhit,368
+company website,2026-12-08,Other declared bots and scripts,7359
+company website,2026-12-08,Other software,141
+company website,2026-12-08,Browser user agent,9829
+company website,2026-12-08,Empty user agent,379
+company website,2026-12-09,GPTBot,82
+company website,2026-12-09,OAI-SearchBot,26
+company website,2026-12-09,ChatGPT-User,9
+company website,2026-12-09,ClaudeBot,57
+company website,2026-12-09,Claude-User,11
+company website,2026-12-09,PerplexityBot,87
+company website,2026-12-09,Meta-ExternalAgent,248
+company website,2026-12-09,Meta-WebIndexer,1018
+company website,2026-12-09,Amazonbot,293
+company website,2026-12-09,Applebot,88
+company website,2026-12-09,Bytespider,214
+company website,2026-12-09,ElevenlabsCrawler,20
+company website,2026-12-09,Googlebot,479
+company website,2026-12-09,Other Google fetchers,120
+company website,2026-12-09,Bingbot,182
+company website,2026-12-09,PetalBot,130
+company website,2026-12-09,Baiduspider,281
+company website,2026-12-09,Sogou,57
+company website,2026-12-09,YandexBot,17
+company website,2026-12-09,DuckDuckBot,6
+company website,2026-12-09,SemrushBot,90
+company website,2026-12-09,AhrefsBot,62
+company website,2026-12-09,DotBot,317
+company website,2026-12-09,facebookexternalhit,405
+company website,2026-12-09,Other declared bots and scripts,4006
+company website,2026-12-09,Other software,267
+company website,2026-12-09,Browser user agent,10326
+company website,2026-12-09,Empty user agent,184
+company website,2026-12-10,GPTBot,26
+company website,2026-12-10,OAI-SearchBot,24
+company website,2026-12-10,ChatGPT-User,6
+company website,2026-12-10,ClaudeBot,44
+company website,2026-12-10,Claude-User,6
+company website,2026-12-10,PerplexityBot,84
+company website,2026-12-10,Meta-ExternalAgent,80
+company website,2026-12-10,Meta-WebIndexer,918
+company website,2026-12-10,Amazonbot,273
+company website,2026-12-10,Applebot,144
+company website,2026-12-10,Bytespider,282
+company website,2026-12-10,ElevenlabsCrawler,25
+company website,2026-12-10,DuckAssistBot,1
+company website,2026-12-10,Googlebot,592
+company website,2026-12-10,Other Google fetchers,80
+company website,2026-12-10,Bingbot,182
+company website,2026-12-10,PetalBot,154
+company website,2026-12-10,Baiduspider,393
+company website,2026-12-10,Sogou,71
+company website,2026-12-10,YandexBot,30
+company website,2026-12-10,DuckDuckBot,8
+company website,2026-12-10,SemrushBot,36
+company website,2026-12-10,AhrefsBot,26
+company website,2026-12-10,DotBot,123
+company website,2026-12-10,DataForSeoBot,69
+company website,2026-12-10,facebookexternalhit,405
+company website,2026-12-10,Other declared bots and scripts,4586
+company website,2026-12-10,Other software,78
+company website,2026-12-10,Browser user agent,12768
+company website,2026-12-10,Empty user agent,16
+company website,2026-12-11,GPTBot,11
+company website,2026-12-11,OAI-SearchBot,42
+company website,2026-12-11,ChatGPT-User,17
+company website,2026-12-11,ClaudeBot,43
+company website,2026-12-11,Claude-User,7
+company website,2026-12-11,PerplexityBot,69
+company website,2026-12-11,Meta-ExternalAgent,110
+company website,2026-12-11,Meta-WebIndexer,896
+company website,2026-12-11,Amazonbot,248
+company website,2026-12-11,Applebot,181
+company website,2026-12-11,Bytespider,226
+company website,2026-12-11,ElevenlabsCrawler,20
+company website,2026-12-11,DuckAssistBot,2
+company website,2026-12-11,Googlebot,432
+company website,2026-12-11,Other Google fetchers,81
+company website,2026-12-11,Bingbot,218
+company website,2026-12-11,PetalBot,232
+company website,2026-12-11,Baiduspider,359
+company website,2026-12-11,Sogou,62
+company website,2026-12-11,YandexBot,56
+company website,2026-12-11,DuckDuckBot,7
+company website,2026-12-11,SemrushBot,56
+company website,2026-12-11,AhrefsBot,27
+company website,2026-12-11,MJ12bot,21
+company website,2026-12-11,DotBot,15
+company website,2026-12-11,DataForSeoBot,34
+company website,2026-12-11,facebookexternalhit,369
+company website,2026-12-11,Other declared bots and scripts,7685
+company website,2026-12-11,Other software,132
+company website,2026-12-11,Browser user agent,16197
+company website,2026-12-11,Empty user agent,613
+company website,2026-12-12,GPTBot,29
+company website,2026-12-12,OAI-SearchBot,59
+company website,2026-12-12,ChatGPT-User,11
+company website,2026-12-12,ClaudeBot,63
+company website,2026-12-12,Claude-User,1
+company website,2026-12-12,PerplexityBot,65
+company website,2026-12-12,Meta-ExternalAgent,93
+company website,2026-12-12,Meta-WebIndexer,1127
+company website,2026-12-12,Amazonbot,235
+company website,2026-12-12,Applebot,150
+company website,2026-12-12,Bytespider,262
+company website,2026-12-12,ElevenlabsCrawler,10
+company website,2026-12-12,Googlebot,455
+company website,2026-12-12,Other Google fetchers,21
+company website,2026-12-12,Bingbot,195
+company website,2026-12-12,PetalBot,155
+company website,2026-12-12,Baiduspider,603
+company website,2026-12-12,Sogou,97
+company website,2026-12-12,YandexBot,66
+company website,2026-12-12,DuckDuckBot,2
+company website,2026-12-12,SemrushBot,106
+company website,2026-12-12,AhrefsBot,30
+company website,2026-12-12,MJ12bot,93
+company website,2026-12-12,DotBot,40
+company website,2026-12-12,DataForSeoBot,2
+company website,2026-12-12,facebookexternalhit,409
+company website,2026-12-12,Other declared bots and scripts,8216
+company website,2026-12-12,Other software,659
+company website,2026-12-12,Browser user agent,9069
+company website,2026-12-12,Empty user agent,209
+company website,2026-12-13,GPTBot,10
+company website,2026-12-13,OAI-SearchBot,37
+company website,2026-12-13,ChatGPT-User,38
+company website,2026-12-13,ClaudeBot,97
+company website,2026-12-13,Claude-User,4
+company website,2026-12-13,PerplexityBot,72
+company website,2026-12-13,Meta-ExternalAgent,52
+company website,2026-12-13,Meta-WebIndexer,1036
+company website,2026-12-13,Amazonbot,83
+company website,2026-12-13,Applebot,131
+company website,2026-12-13,Bytespider,297
+company website,2026-12-13,ElevenlabsCrawler,1
+company website,2026-12-13,DuckAssistBot,1
+company website,2026-12-13,Googlebot,454
+company website,2026-12-13,Other Google fetchers,39
+company website,2026-12-13,Bingbot,153
+company website,2026-12-13,PetalBot,118
+company website,2026-12-13,Baiduspider,412
+company website,2026-12-13,Sogou,37
+company website,2026-12-13,YandexBot,266
+company website,2026-12-13,DuckDuckBot,5
+company website,2026-12-13,SemrushBot,37
+company website,2026-12-13,AhrefsBot,31
+company website,2026-12-13,MJ12bot,84
+company website,2026-12-13,DotBot,32
+company website,2026-12-13,facebookexternalhit,355
+company website,2026-12-13,Other declared bots and scripts,7302
+company website,2026-12-13,Other software,208
+company website,2026-12-13,Browser user agent,8275
+company website,2026-12-13,Empty user agent,7
+company website,2026-12-14,GPTBot,10
+company website,2026-12-14,OAI-SearchBot,26
+company website,2026-12-14,ChatGPT-User,6
+company website,2026-12-14,ClaudeBot,91
+company website,2026-12-14,Claude-User,9
+company website,2026-12-14,PerplexityBot,109
+company website,2026-12-14,Meta-ExternalAgent,324
+company website,2026-12-14,Meta-WebIndexer,963
+company website,2026-12-14,Amazonbot,105
+company website,2026-12-14,Applebot,39
+company website,2026-12-14,Bytespider,212
+company website,2026-12-14,Googlebot,510
+company website,2026-12-14,Other Google fetchers,117
+company website,2026-12-14,Bingbot,218
+company website,2026-12-14,PetalBot,110
+company website,2026-12-14,Baiduspider,524
+company website,2026-12-14,Sogou,97
+company website,2026-12-14,YandexBot,43
+company website,2026-12-14,DuckDuckBot,5
+company website,2026-12-14,SemrushBot,88
+company website,2026-12-14,AhrefsBot,31
+company website,2026-12-14,MJ12bot,148
+company website,2026-12-14,DotBot,24
+company website,2026-12-14,DataForSeoBot,20
+company website,2026-12-14,facebookexternalhit,354
+company website,2026-12-14,Other declared bots and scripts,5287
+company website,2026-12-14,Other software,336
+company website,2026-12-14,Browser user agent,10522
+company website,2026-12-14,Empty user agent,145
+company website,2026-12-15,GPTBot,9
+company website,2026-12-15,OAI-SearchBot,19
+company website,2026-12-15,ChatGPT-User,9
+company website,2026-12-15,ClaudeBot,62
+company website,2026-12-15,Claude-User,8
+company website,2026-12-15,PerplexityBot,85
+company website,2026-12-15,Meta-ExternalAgent,92
+company website,2026-12-15,Meta-WebIndexer,1027
+company website,2026-12-15,Amazonbot,84
+company website,2026-12-15,Applebot,180
+company website,2026-12-15,Bytespider,183
+company website,2026-12-15,ElevenlabsCrawler,13
+company website,2026-12-15,DuckAssistBot,2
+company website,2026-12-15,Googlebot,694
+company website,2026-12-15,Other Google fetchers,46
+company website,2026-12-15,Bingbot,152
+company website,2026-12-15,PetalBot,127
+company website,2026-12-15,Baiduspider,264
+company website,2026-12-15,Sogou,301
+company website,2026-12-15,YandexBot,16
+company website,2026-12-15,DuckDuckBot,3
+company website,2026-12-15,SemrushBot,44
+company website,2026-12-15,AhrefsBot,56
+company website,2026-12-15,MJ12bot,25
+company website,2026-12-15,DotBot,46
+company website,2026-12-15,DataForSeoBot,12
+company website,2026-12-15,facebookexternalhit,329
+company website,2026-12-15,Other declared bots and scripts,14020
+company website,2026-12-15,Other software,414
+company website,2026-12-15,Browser user agent,15485
+company website,2026-12-15,Empty user agent,156
+company website,2026-12-16,GPTBot,82
+company website,2026-12-16,OAI-SearchBot,32
+company website,2026-12-16,ChatGPT-User,17
+company website,2026-12-16,ClaudeBot,153
+company website,2026-12-16,Claude-User,14
+company website,2026-12-16,PerplexityBot,75
+company website,2026-12-16,Meta-ExternalAgent,273
+company website,2026-12-16,Meta-WebIndexer,1130
+company website,2026-12-16,Amazonbot,89
+company website,2026-12-16,Applebot,105
+company website,2026-12-16,Bytespider,201
+company website,2026-12-16,ElevenlabsCrawler,3
+company website,2026-12-16,DuckAssistBot,1
+company website,2026-12-16,Googlebot,549
+company website,2026-12-16,Other Google fetchers,272
+company website,2026-12-16,Bingbot,417
+company website,2026-12-16,PetalBot,159
+company website,2026-12-16,Baiduspider,274
+company website,2026-12-16,Sogou,58
+company website,2026-12-16,YandexBot,95
+company website,2026-12-16,DuckDuckBot,4
+company website,2026-12-16,SemrushBot,95
+company website,2026-12-16,AhrefsBot,60
+company website,2026-12-16,MJ12bot,45
+company website,2026-12-16,DotBot,17
+company website,2026-12-16,DataForSeoBot,9
+company website,2026-12-16,facebookexternalhit,353
+company website,2026-12-16,Other declared bots and scripts,4296
+company website,2026-12-16,Other software,292
+company website,2026-12-16,Browser user agent,14955
+company website,2026-12-16,Empty user agent,118
+company website,2026-12-17,GPTBot,61
+company website,2026-12-17,OAI-SearchBot,57
+company website,2026-12-17,ChatGPT-User,6
+company website,2026-12-17,ClaudeBot,139
+company website,2026-12-17,Claude-User,5
+company website,2026-12-17,PerplexityBot,92
+company website,2026-12-17,Meta-ExternalAgent,267
+company website,2026-12-17,Meta-WebIndexer,1223
+company website,2026-12-17,Amazonbot,114
+company website,2026-12-17,Applebot,95
+company website,2026-12-17,Bytespider,118
+company website,2026-12-17,ElevenlabsCrawler,60
+company website,2026-12-17,DuckAssistBot,5
+company website,2026-12-17,Googlebot,770
+company website,2026-12-17,Other Google fetchers,484
+company website,2026-12-17,Bingbot,330
+company website,2026-12-17,PetalBot,180
+company website,2026-12-17,Baiduspider,479
+company website,2026-12-17,Sogou,150
+company website,2026-12-17,YandexBot,41
+company website,2026-12-17,DuckDuckBot,8
+company website,2026-12-17,SemrushBot,136
+company website,2026-12-17,AhrefsBot,27
+company website,2026-12-17,MJ12bot,8
+company website,2026-12-17,DotBot,29
+company website,2026-12-17,DataForSeoBot,3
+company website,2026-12-17,facebookexternalhit,355
+company website,2026-12-17,Other declared bots and scripts,3294
+company website,2026-12-17,Other software,259
+company website,2026-12-17,Browser user agent,16712
+company website,2026-12-17,Empty user agent,17
+company website,2026-12-18,GPTBot,61
+company website,2026-12-18,OAI-SearchBot,35
+company website,2026-12-18,ChatGPT-User,12
+company website,2026-12-18,ClaudeBot,217
+company website,2026-12-18,Claude-User,9
+company website,2026-12-18,PerplexityBot,128
+company website,2026-12-18,Meta-ExternalAgent,285
+company website,2026-12-18,Meta-WebIndexer,857
+company website,2026-12-18,Amazonbot,103
+company website,2026-12-18,Applebot,111
+company website,2026-12-18,Bytespider,199
+company website,2026-12-18,ElevenlabsCrawler,7
+company website,2026-12-18,Googlebot,486
+company website,2026-12-18,Other Google fetchers,103
+company website,2026-12-18,Bingbot,313
+company website,2026-12-18,PetalBot,153
+company website,2026-12-18,Baiduspider,418
+company website,2026-12-18,Sogou,11
+company website,2026-12-18,YandexBot,81
+company website,2026-12-18,DuckDuckBot,2
+company website,2026-12-18,SemrushBot,57
+company website,2026-12-18,AhrefsBot,33
+company website,2026-12-18,MJ12bot,6
+company website,2026-12-18,DotBot,17
+company website,2026-12-18,DataForSeoBot,93
+company website,2026-12-18,facebookexternalhit,371
+company website,2026-12-18,Other declared bots and scripts,4941
+company website,2026-12-18,Other software,331
+company website,2026-12-18,Browser user agent,17142
+company website,2026-12-18,Empty user agent,14
+company website,2026-12-19,GPTBot,98
+company website,2026-12-19,OAI-SearchBot,19
+company website,2026-12-19,ChatGPT-User,7
+company website,2026-12-19,ClaudeBot,316
+company website,2026-12-19,Claude-User,13
+company website,2026-12-19,PerplexityBot,103
+company website,2026-12-19,Meta-ExternalAgent,240
+company website,2026-12-19,Meta-WebIndexer,1064
+company website,2026-12-19,Amazonbot,128
+company website,2026-12-19,Applebot,126
+company website,2026-12-19,Bytespider,240
+company website,2026-12-19,ElevenlabsCrawler,9
+company website,2026-12-19,Googlebot,488
+company website,2026-12-19,Other Google fetchers,215
+company website,2026-12-19,Bingbot,250
+company website,2026-12-19,PetalBot,161
+company website,2026-12-19,Baiduspider,388
+company website,2026-12-19,Sogou,15
+company website,2026-12-19,YandexBot,211
+company website,2026-12-19,DuckDuckBot,4
+company website,2026-12-19,SemrushBot,67
+company website,2026-12-19,AhrefsBot,93
+company website,2026-12-19,MJ12bot,10
+company website,2026-12-19,DotBot,25
+company website,2026-12-19,facebookexternalhit,352
+company website,2026-12-19,Other declared bots and scripts,2913
+company website,2026-12-19,Other software,248
+company website,2026-12-19,Browser user agent,17276
+company website,2026-12-19,Empty user agent,105
+company website,2026-12-20,GPTBot,19
+company website,2026-12-20,OAI-SearchBot,33
+company website,2026-12-20,ChatGPT-User,5
+company website,2026-12-20,ClaudeBot,144
+company website,2026-12-20,Claude-User,3
+company website,2026-12-20,PerplexityBot,148
+company website,2026-12-20,Meta-ExternalAgent,246
+company website,2026-12-20,Meta-WebIndexer,1213
+company website,2026-12-20,Amazonbot,97
+company website,2026-12-20,Applebot,117
+company website,2026-12-20,Bytespider,297
+company website,2026-12-20,DuckAssistBot,1
+company website,2026-12-20,Googlebot,572
+company website,2026-12-20,Other Google fetchers,161
+company website,2026-12-20,Bingbot,209
+company website,2026-12-20,PetalBot,89
+company website,2026-12-20,Baiduspider,414
+company website,2026-12-20,Sogou,171
+company website,2026-12-20,YandexBot,26
+company website,2026-12-20,DuckDuckBot,9
+company website,2026-12-20,SemrushBot,35
+company website,2026-12-20,AhrefsBot,29
+company website,2026-12-20,MJ12bot,29
+company website,2026-12-20,DotBot,25
+company website,2026-12-20,DataForSeoBot,61
+company website,2026-12-20,facebookexternalhit,361
+company website,2026-12-20,Other declared bots and scripts,2440
+company website,2026-12-20,Other software,326
+company website,2026-12-20,Browser user agent,17300
+company website,2026-12-20,Empty user agent,161
+company website,2026-12-21,GPTBot,30
+company website,2026-12-21,OAI-SearchBot,21
+company website,2026-12-21,ClaudeBot,31
+company website,2026-12-21,Claude-User,6
+company website,2026-12-21,PerplexityBot,44
+company website,2026-12-21,Meta-WebIndexer,324
+company website,2026-12-21,Amazonbot,41
+company website,2026-12-21,Applebot,25
+company website,2026-12-21,Bytespider,125
+company website,2026-12-21,ElevenlabsCrawler,3
+company website,2026-12-21,Googlebot,176
+company website,2026-12-21,Other Google fetchers,564
+company website,2026-12-21,Bingbot,98
+company website,2026-12-21,PetalBot,46
+company website,2026-12-21,Baiduspider,114
+company website,2026-12-21,Sogou,89
+company website,2026-12-21,YandexBot,3
+company website,2026-12-21,SemrushBot,7
+company website,2026-12-21,AhrefsBot,11
+company website,2026-12-21,DotBot,29
+company website,2026-12-21,DataForSeoBot,9
+company website,2026-12-21,facebookexternalhit,116
+company website,2026-12-21,Other declared bots and scripts,1412
+company website,2026-12-21,Other software,142
+company website,2026-12-21,Browser user agent,5187
+company website,2026-12-21,Empty user agent,123

@@ -1,0 +1,11 @@
+site,ai_company,page_requests_with_its_referrer,more_tagged_utm_source_chatgpt_without_referrer,crawler_requests
+demo stores,OpenAI,0,0,5907
+demo stores,Perplexity,0,0,0
+demo stores,Anthropic,0,0,6859
+demo stores,Google Gemini,0,0,
+demo stores,Microsoft Copilot,0,0,
+company website,OpenAI,12,10,1325
+company website,Perplexity,1,0,1377
+company website,Anthropic,0,0,1640
+company website,Google Gemini,3,0,
+company website,Microsoft Copilot,0,0,

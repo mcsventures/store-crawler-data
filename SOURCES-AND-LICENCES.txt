@@ -1,0 +1,21 @@
+Sources and licence terms for "Store crawler data, December 2026"
+
+1. Access logs
+Our own nginx logs, 7 to 21 December 2026. The raw logs are not published.
+
+2. Address lists used for the address check (downloaded 28 December 2026, not included here)
+Googlebot: https://developers.google.com/static/crawling/ipranges/common-crawlers.json
+Bingbot: https://www.bing.com/toolbox/bingbot.json
+GPTBot: https://openai.com/gptbot.json
+OAI-SearchBot: https://openai.com/searchbot.json
+ChatGPT-User: https://openai.com/chatgpt-user.json
+ClaudeBot: https://claude.com/crawling/bots.json
+PerplexityBot: https://www.perplexity.ai/perplexitybot.json
+Applebot: https://search.developer.apple.com/applebot.json
+Amazonbot: https://amzndevresources.com/amazonbot/amazonbot-ip-addresses.json
+CCBot: https://index.commoncrawl.org/ccbot.json
+AhrefsBot: https://api.ahrefs.com/v3/public/crawler-ip-ranges
+None of these companies endorses this dataset.
+
+3. Our own work (script, table layout and counts)
+M-Connect Media releases it under Creative Commons Attribution 4.0 International (CC BY 4.0), https://creativecommons.org/licenses/by/4.0/ . Credit M-Connect Media and link to the report.

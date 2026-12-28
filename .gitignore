@@ -1,0 +1,5 @@
+logs/
+ip-lists/
+own_addresses.txt
+out/
+__pycache__/

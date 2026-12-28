@@ -1,0 +1,9 @@
+site,client,plain_page,plain_page_pct,query_string,query_string_pct,search,search_pct,store_switch,store_switch_pct,static_file,static_file_pct,robots_txt,robots_txt_pct
+demo stores,AI crawlers,47952,8.13,15282,2.59,485,0.08,226277,38.34,297732,50.45,2426,0.41
+demo stores,Googlebot,934,6.47,715,4.95,0,0.0,429,2.97,11875,82.2,494,3.42
+demo stores,SemrushBot,34644,0.65,1223386,23.13,0,0.0,3974738,75.14,0,0.0,57314,1.08
+demo stores,Browser user agent,381473,7.88,67891,1.4,1958,0.04,2014979,41.64,2370854,48.99,2165,0.04
+company website,AI crawlers,7952,27.39,942,3.25,0,0.0,0,0.0,19572,67.42,563,1.94
+company website,Googlebot,5320,71.01,588,7.85,0,0.0,0,0.0,1497,19.98,87,1.16
+company website,SemrushBot,1053,43.69,1,0.04,0,0.0,0,0.0,1095,45.44,261,10.83
+company website,Browser user agent,132616,67.14,6401,3.24,16,0.01,0,0.0,57848,29.29,649,0.33

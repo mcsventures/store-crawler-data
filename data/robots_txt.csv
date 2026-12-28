@@ -1,0 +1,29 @@
+client,owner,group,requests_demo_stores,requests_content_site,robots_txt_demo_stores,robots_txt_content_site
+GPTBot,OpenAI,AI crawler,5182,579,0,0
+OAI-SearchBot,OpenAI,AI crawler,554,585,554,132
+ChatGPT-User,OpenAI,AI crawler,171,161,0,3
+ClaudeBot,Anthropic,AI crawler,6859,1530,675,205
+Claude-User,Anthropic,AI crawler,0,110,0,29
+PerplexityBot,Perplexity,AI crawler,0,1377,0,76
+Meta-ExternalAgent,Meta,AI crawler,222583,2334,0,0
+Meta-WebIndexer,Meta,AI crawler,246279,14895,0,1
+Amazonbot,Amazon,AI crawler,3739,2437,29,0
+Applebot,Apple,AI crawler,37770,1656,230,39
+Bytespider,ByteDance,AI crawler,21834,3166,150,45
+CCBot,Common Crawl,AI crawler,863,0,175,0
+ElevenlabsCrawler,ElevenLabs,AI crawler,44320,183,613,23
+DuckAssistBot,DuckDuckGo,AI crawler,0,16,0,10
+Googlebot,Google,Search engine,14447,7492,494,87
+Other Google fetchers,Google,Search engine,3580,2449,0,0
+Bingbot,Microsoft,Search engine,644,3296,146,43
+PetalBot,Huawei,Search engine,145114,2067,14,0
+Baiduspider,Baidu,Search engine,44077,5517,2,1
+Sogou,Sogou,Search engine,32505,1290,51,14
+YandexBot,Yandex,Search engine,626,962,417,160
+DuckDuckBot,DuckDuckGo,Search engine,0,75,0,10
+SemrushBot,Semrush,SEO tool,5290082,2410,57314,261
+AhrefsBot,Ahrefs,SEO tool,1411,630,15,81
+MJ12bot,Majestic,SEO tool,308,546,133,89
+DotBot,Moz,SEO tool,3093,784,373,35
+DataForSeoBot,DataForSEO,SEO tool,684,315,49,13
+facebookexternalhit,Meta,Link preview,115409,5348,6980,200

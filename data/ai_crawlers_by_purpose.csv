@@ -1,0 +1,9 @@
+site,purpose,requests,share_of_ai_requests_pct
+demo stores,training,301641,51.11
+demo stores,AI search,246833,41.83
+demo stores,mixed,41509,7.03
+demo stores,user request,171,0.03
+company website,training,7792,26.84
+company website,AI search,16857,58.07
+company website,mixed,4093,14.1
+company website,user request,287,0.99
