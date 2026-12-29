@@ -63,6 +63,11 @@ Set `--first-day` and `--last-day` to your first and last full day.
 
 To name this data in an article or a paper, use "Cite this repository" at the top right of this page. If a number looks wrong, [open an issue](https://github.com/mcsventures/store-crawler-data/issues).
 
+## Related
+
+- On a shop with one store view, category filters and sorting are the links that multiply. Our free module [Layered Nav Noindex](https://github.com/mcsventures/magento2-layered-nav-noindex) tells search engines to leave those pages out of their index. It doesn't stop the requests. [This article](https://www.mconnectmedia.com/blog/magento-layered-navigation-seo/) explains when to use noindex, a canonical tag or robots.txt.
+- [magento-vulnerability-data](https://github.com/mcsventures/magento-vulnerability-data) lists the 436 Magento security holes published from 2015 to 2026.
+
 ## Licence
 
 Our own part (the script, the table layout and the counts) is [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/): use it as you like, credit M-Connect Media and link to the report. Crawler and company names belong to their owners. More in [SOURCES-AND-LICENCES.txt](SOURCES-AND-LICENCES.txt).
